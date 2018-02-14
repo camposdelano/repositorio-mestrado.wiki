@@ -1,0 +1,1 @@
+Repositório contendo os arquivos utilizados e\ou gerados no âmbito da proposta de mestrado.
